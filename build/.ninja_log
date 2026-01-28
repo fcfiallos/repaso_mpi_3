@@ -1,0 +1,7 @@
+# ninja log v7
+284	2333	7912407601860880	CMakeFiles/rep3colec.dir/Debug/filtro_suavidad.cpp.obj	493dd334888ff8ac
+107	2342	7912407600114837	CMakeFiles/rep3pp.dir/Debug/filtro_suavidad.cpp.obj	5a4a0dbb34287768
+42	6717	7912475787544533	CMakeFiles/rep3colec.dir/Debug/main_colectiva.cpp.obj	e498c155b83eff6a
+14	5649	7912407599198617	CMakeFiles/rep3pp.dir/Debug/main_punto_punto.cpp.obj	18f659eb124c791a
+6719	11535	7912475854224306	Debug/rep3colec.exe	78cde0133dd53ee
+5649	9857	7912407655530556	Debug/rep3pp.exe	fe68932b69022883

@@ -1,0 +1,74 @@
+[
+{
+  "directory": "C:/tools/Proyectos/repaso_mpi_3/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -g -o CMakeFiles\\rep3pp.dir\\Debug\\main_punto_punto.cpp.obj -c C:\\tools\\Proyectos\\repaso_mpi_3\\main_punto_punto.cpp",
+  "file": "C:/tools/Proyectos/repaso_mpi_3/main_punto_punto.cpp",
+  "output": "C:/tools/Proyectos/repaso_mpi_3/build/CMakeFiles/rep3pp.dir/Debug/main_punto_punto.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/repaso_mpi_3/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -g -o CMakeFiles\\rep3pp.dir\\Debug\\filtro_suavidad.cpp.obj -c C:\\tools\\Proyectos\\repaso_mpi_3\\filtro_suavidad.cpp",
+  "file": "C:/tools/Proyectos/repaso_mpi_3/filtro_suavidad.cpp",
+  "output": "C:/tools/Proyectos/repaso_mpi_3/build/CMakeFiles/rep3pp.dir/Debug/filtro_suavidad.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/repaso_mpi_3/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -O3 -DNDEBUG -o CMakeFiles\\rep3pp.dir\\Release\\main_punto_punto.cpp.obj -c C:\\tools\\Proyectos\\repaso_mpi_3\\main_punto_punto.cpp",
+  "file": "C:/tools/Proyectos/repaso_mpi_3/main_punto_punto.cpp",
+  "output": "C:/tools/Proyectos/repaso_mpi_3/build/CMakeFiles/rep3pp.dir/Release/main_punto_punto.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/repaso_mpi_3/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -O3 -DNDEBUG -o CMakeFiles\\rep3pp.dir\\Release\\filtro_suavidad.cpp.obj -c C:\\tools\\Proyectos\\repaso_mpi_3\\filtro_suavidad.cpp",
+  "file": "C:/tools/Proyectos/repaso_mpi_3/filtro_suavidad.cpp",
+  "output": "C:/tools/Proyectos/repaso_mpi_3/build/CMakeFiles/rep3pp.dir/Release/filtro_suavidad.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/repaso_mpi_3/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -O2 -g -DNDEBUG -o CMakeFiles\\rep3pp.dir\\RelWithDebInfo\\main_punto_punto.cpp.obj -c C:\\tools\\Proyectos\\repaso_mpi_3\\main_punto_punto.cpp",
+  "file": "C:/tools/Proyectos/repaso_mpi_3/main_punto_punto.cpp",
+  "output": "C:/tools/Proyectos/repaso_mpi_3/build/CMakeFiles/rep3pp.dir/RelWithDebInfo/main_punto_punto.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/repaso_mpi_3/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -O2 -g -DNDEBUG -o CMakeFiles\\rep3pp.dir\\RelWithDebInfo\\filtro_suavidad.cpp.obj -c C:\\tools\\Proyectos\\repaso_mpi_3\\filtro_suavidad.cpp",
+  "file": "C:/tools/Proyectos/repaso_mpi_3/filtro_suavidad.cpp",
+  "output": "C:/tools/Proyectos/repaso_mpi_3/build/CMakeFiles/rep3pp.dir/RelWithDebInfo/filtro_suavidad.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/repaso_mpi_3/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -g -o CMakeFiles\\rep3colec.dir\\Debug\\main_colectiva.cpp.obj -c C:\\tools\\Proyectos\\repaso_mpi_3\\main_colectiva.cpp",
+  "file": "C:/tools/Proyectos/repaso_mpi_3/main_colectiva.cpp",
+  "output": "C:/tools/Proyectos/repaso_mpi_3/build/CMakeFiles/rep3colec.dir/Debug/main_colectiva.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/repaso_mpi_3/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -g -o CMakeFiles\\rep3colec.dir\\Debug\\filtro_suavidad.cpp.obj -c C:\\tools\\Proyectos\\repaso_mpi_3\\filtro_suavidad.cpp",
+  "file": "C:/tools/Proyectos/repaso_mpi_3/filtro_suavidad.cpp",
+  "output": "C:/tools/Proyectos/repaso_mpi_3/build/CMakeFiles/rep3colec.dir/Debug/filtro_suavidad.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/repaso_mpi_3/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -O3 -DNDEBUG -o CMakeFiles\\rep3colec.dir\\Release\\main_colectiva.cpp.obj -c C:\\tools\\Proyectos\\repaso_mpi_3\\main_colectiva.cpp",
+  "file": "C:/tools/Proyectos/repaso_mpi_3/main_colectiva.cpp",
+  "output": "C:/tools/Proyectos/repaso_mpi_3/build/CMakeFiles/rep3colec.dir/Release/main_colectiva.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/repaso_mpi_3/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -O3 -DNDEBUG -o CMakeFiles\\rep3colec.dir\\Release\\filtro_suavidad.cpp.obj -c C:\\tools\\Proyectos\\repaso_mpi_3\\filtro_suavidad.cpp",
+  "file": "C:/tools/Proyectos/repaso_mpi_3/filtro_suavidad.cpp",
+  "output": "C:/tools/Proyectos/repaso_mpi_3/build/CMakeFiles/rep3colec.dir/Release/filtro_suavidad.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/repaso_mpi_3/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -O2 -g -DNDEBUG -o CMakeFiles\\rep3colec.dir\\RelWithDebInfo\\main_colectiva.cpp.obj -c C:\\tools\\Proyectos\\repaso_mpi_3\\main_colectiva.cpp",
+  "file": "C:/tools/Proyectos/repaso_mpi_3/main_colectiva.cpp",
+  "output": "C:/tools/Proyectos/repaso_mpi_3/build/CMakeFiles/rep3colec.dir/RelWithDebInfo/main_colectiva.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/repaso_mpi_3/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -O2 -g -DNDEBUG -o CMakeFiles\\rep3colec.dir\\RelWithDebInfo\\filtro_suavidad.cpp.obj -c C:\\tools\\Proyectos\\repaso_mpi_3\\filtro_suavidad.cpp",
+  "file": "C:/tools/Proyectos/repaso_mpi_3/filtro_suavidad.cpp",
+  "output": "C:/tools/Proyectos/repaso_mpi_3/build/CMakeFiles/rep3colec.dir/RelWithDebInfo/filtro_suavidad.cpp.obj"
+}
+]
